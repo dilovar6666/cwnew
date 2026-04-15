@@ -1,0 +1,181 @@
+$mainColor: #217BF4;
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+@mixin container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+@mixin buttons {
+    padding: 15px 40px;
+    font-size: 18px;
+    background-color: $mainColor;
+    border: none;
+    border-radius: 10px;
+    color: white
+}
+
+header {
+    @include container();
+
+    div {
+        display: flex;
+        gap: 50px;
+        align-items: center;
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+    }
+
+    input {
+        padding: 10px;
+        border: none;
+        outline: none;
+        border-bottom: 1px solid gray;
+    }
+}
+
+.section1 {
+    @include container();
+    background: linear-gradient(rgba(212, 231, 254, 0),rgba(212, 231, 254, 1));
+
+    aside {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: start;
+
+        h1 {
+            font-size: 55px;
+        }
+
+        p {
+            font-size: 22px;
+            color: gray;
+        }
+
+        button {
+            @include buttons();
+            background-color: #E9F2FE;
+            color: $mainColor;
+        }
+
+        div {
+            button {
+                @include buttons;
+            }
+
+            button:last-child {
+                @include buttons;
+                border: 1px solid $mainColor;
+                color: $mainColor;
+                background-color: white;
+            }
+        }
+    }
+}
+.section2{
+    @include container();
+    margin-top: 80px;
+    .main{
+        display: flex;
+        align-items: center;
+        gap: 30px;
+
+        .m2{
+            display: flex;
+            flex-direction: column;
+            row-gap: 30px;
+        }
+    }
+    aside{
+        width: 40%;
+        height: 350px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        h1{
+            font-size: 46px;
+            font-weight: 700;
+            line-height: 48px;
+        }
+        .pt{
+            font-size: 20px;
+            color: rgba(33, 123, 244, 1);
+        }
+        p{
+            font-size: 19px;
+            line-height: 28px;
+            font-weight: 400;
+            color: rgba(101, 100, 100, 1);
+        }
+        ul{
+            margin-left: 30px;
+            li{
+                margin-top: 10px;
+            }
+        }
+    }
+}
+.section3{
+    @include container();
+    align-items: center;
+    margin-top: 50px;
+    .card{
+        width: 23%;
+        height: 240px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        border: 1px solid rgba(94, 94, 94, 0.37);
+        border-radius: 14px;
+        align-items: start;
+        p{
+            color: rgba(93, 91, 112, 1);
+        }
+    }
+    aside{
+        width: 36%;
+        height: 290px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: start;
+        h1{
+            font-size: 41px;
+            font-weight: 700;
+            line-height: 48px;
+        }
+        .pt{
+            font-size: 16px;
+            color: rgba(33, 123, 244, 1);
+        }
+        p{
+            font-size: 21px;
+            line-height: 28px;
+            font-weight: 400;
+            color: rgba(101, 100, 100, 1);
+        }
+        ul{
+            margin-left: 30px;
+            li{
+                margin-top: 10px;
+            }
+        }
+        button{
+            @include buttons();
+        }
+    }
+}
