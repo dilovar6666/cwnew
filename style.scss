@@ -15,14 +15,14 @@ $mainColor: #217BF4;
     margin: auto;
 }
 
-@mixin buttons {
-    padding: 15px 40px;
-    font-size: 18px;
-    background-color: $mainColor;
-    border: none;
-    border-radius: 10px;
-    color: white
-}
+    @mixin buttons {
+        padding: 15px 40px;
+        font-size: 18px;
+        background-color: $mainColor;
+        border: none;
+        border-radius: 10px;
+        color: white
+    }
 
 header {
     @include container();
