@@ -320,4 +320,117 @@ header input {
   font-size: 16px;
   font-weight: 400;
   color: rgb(101, 100, 100);
+}
+
+.section6 {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 20px;
+  max-width: 1250px;
+  margin: auto;
+  background-color: rgb(229, 240, 253);
+  margin-bottom: 70px;
+}
+.section6 aside {
+  width: 36%;
+  height: 290px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: start;
+}
+.section6 aside h1 {
+  font-size: 41px;
+  font-weight: 700;
+  line-height: 48px;
+}
+.section6 aside .pt {
+  font-size: 16px;
+  color: rgb(33, 123, 244);
+}
+.section6 aside p {
+  font-size: 21px;
+  line-height: 28px;
+  font-weight: 400;
+  color: rgb(101, 100, 100);
+}
+.section6 aside ul {
+  margin-left: 30px;
+}
+.section6 aside ul li {
+  margin-top: 10px;
+}
+.section6 aside button {
+  padding: 15px 40px;
+  font-size: 18px;
+  background-color: #217BF4;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  background-image: url(./forimg/image\ 288.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 0;
+  width: 184px;
+  height: 52px;
+  background-color: rgba(0, 0, 255, 0);
+}
+.section6 aside .bt22 {
+  padding: 15px 40px;
+  font-size: 18px;
+  background-color: #217BF4;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  background-image: url(./forimg/image\ 289\ \(2\).png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 0;
+  width: 164px;
+  height: 52px;
+  background-color: rgba(0, 0, 255, 0);
+}
+.section6 img {
+  width: 50%;
+  position: relative;
+  top: 20px;
+}
+
+.section7 {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 20px;
+  max-width: 1250px;
+  margin: auto;
+  margin-top: 40px;
+}
+.section7 .card4 {
+  width: 350px;
+  height: 450px;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-evenly;
+  text-align: left;
+  padding-bottom: 30px;
+}
+.section7 .card4 img {
+  width: 100%;
+  border-radius: 20px;
+  margin-left: 5%;
+}
+.section7 .card4 h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: rgb(47, 44, 74);
+}
+.section7 .card4 p {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgb(101, 100, 100);
 }/*# sourceMappingURL=style.css.map */
