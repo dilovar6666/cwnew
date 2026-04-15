@@ -188,4 +188,68 @@ header input {
   border: none;
   border-radius: 10px;
   color: white;
+}
+
+.zag {
+  max-width: 460px;
+  text-align: center;
+  margin: auto;
+  margin-top: 70px;
+}
+.zag h3 {
+  font-size: 18px;
+  color: rgb(33, 123, 244);
+  font-weight: 500;
+}
+.zag h1 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 36px;
+  color: rgb(10, 9, 61);
+  margin-top: 10px;
+}
+.zag p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: rgb(101, 100, 100);
+  margin-top: 10px;
+}
+
+.section4 {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 20px;
+  max-width: 1250px;
+  margin: auto;
+  flex-wrap: wrap;
+  gap: 70px;
+  justify-content: center;
+  margin-top: 20px;
+  background-image: url(./forimg/base.png);
+}
+.section4 .card2 {
+  width: 500px;
+  height: 140px;
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  border-radius: 14px;
+  box-shadow: 0px 0px 40px rgba(128, 128, 128, 0.34);
+  margin-top: 20px;
+}
+.section4 .card2 h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: rgb(47, 44, 74);
+  margin-bottom: 10px;
+}
+.section4 .card2 p {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  color: rgb(101, 100, 100);
 }/*# sourceMappingURL=style.css.map */
